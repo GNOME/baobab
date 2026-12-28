@@ -10,32 +10,39 @@
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2010, 2011, 2013, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
 # Vika Leimane <vika.leimane@gmail.com>, 2020.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/baobab/issues/\n"
-"POT-Creation-Date: 2024-09-03 20:06+0000\n"
-"PO-Revision-Date: 2024-10-01 15:38+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-03-12 22:11+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.baobab.appdata.xml.in:6 data/org.gnome.baobab.desktop.in:3
-#: data/ui/baobab-main-window.ui:35 src/baobab-window.vala:260
+#: data/org.gnome.baobab.desktop.in:2 data/org.gnome.baobab.metainfo.xml.in:6
+#: data/ui/baobab-main-window.ui:35 src/baobab-window.vala:262
 msgid "Disk Usage Analyzer"
-msgstr "Diska izmantojuma analizators"
+msgstr "Diska izmantošanas analizators"
 
-#: data/org.gnome.baobab.appdata.xml.in:7 data/org.gnome.baobab.desktop.in:4
+#: data/org.gnome.baobab.desktop.in:3 data/org.gnome.baobab.metainfo.xml.in:7
 msgid "Check folder sizes and available disk space"
 msgstr "Pārbauda mapju izmērus un pieejamo diska vietu"
 
-#: data/org.gnome.baobab.appdata.xml.in:9
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.baobab.desktop.in:5
+msgid "storage;space;cleanup;"
+msgstr "uzkopšana;vieta;krātuve;"
+
+#: data/org.gnome.baobab.metainfo.xml.in:9
 msgid ""
 "A simple application to keep your disk usage and available space under "
 "control."
@@ -43,35 +50,31 @@ msgstr ""
 "Vienkārša lietotne, kas palīdz uzraudzīt disku izmantojumu un brīvi pieejamo "
 "vietas apjomu."
 
-#: data/org.gnome.baobab.appdata.xml.in:12
+#: data/org.gnome.baobab.metainfo.xml.in:12
 msgid ""
 "Disk Usage Analyzer can scan specific folders, storage devices and online "
 "accounts. It provides both a tree and a graphical representation showing the "
 "size of each folder, making it easy to identify where disk space is wasted."
 msgstr ""
-"Disku izmantojuma analizators var skenēt noteiktas mapes, krātuvju ierīces "
-"un tiešsaistes kontus. Tas sniedz gan koka skatu, gan grafiku, kas rāda "
-"katras mapes izmēru. Tādējādi ir vieglāk noteikt, kur diska vieta tiek "
-"izniekota."
+"Diska izmantošanas analizators var skenēt noteiktas mapes, krātuvju ierīces "
+"un tiešsaistes kontus. Tas sniedz gan koka skatu, gan grafisku attēlojumu, "
+"kas rāda katras mapes izmēru. Tādējādi ir vieglāk noteikt, kur diska vieta "
+"tiek izniekota."
 
-#: data/org.gnome.baobab.appdata.xml.in:20
+#: data/org.gnome.baobab.metainfo.xml.in:20
 msgid "Devices and Locations View"
 msgstr "Ierīču un vietu skats"
 
 # gdictsrc/gdict-app.c:117
-#: data/org.gnome.baobab.appdata.xml.in:24
+#: data/org.gnome.baobab.metainfo.xml.in:24
 msgid "Scan View"
 msgstr "Skenēšanas skats"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.baobab.appdata.xml.in:43 src/baobab-window.vala:262
+#: data/org.gnome.baobab.metainfo.xml.in:41
+#: data/org.gnome.baobab.metainfo.xml.in:43 src/baobab-window.vala:264
 msgid "The GNOME Project"
 msgstr "GNOME projekts"
-
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.baobab.desktop.in:6
-msgid "storage;space;cleanup;"
-msgstr "uzkopšana;vieta;krātuve;"
 
 #: data/org.gnome.baobab.gschema.xml:9
 msgid "Excluded locations URIs"
@@ -105,52 +108,6 @@ msgstr "Logs maksimizēts"
 msgid "Whether or not the window is maximized"
 msgstr "Vai logs ir maksimizēts"
 
-#: data/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Vispārīgi"
-
-#: data/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Show help"
-msgstr "Rādīt palīdzību"
-
-#: data/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show / Hide primary menu"
-msgstr "Rādīt / slēpt galveno izvēlni"
-
-#: data/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Iziet"
-
-#: data/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Show Keyboard Shortcuts"
-msgstr "Rādīt tastatūras saīsnes"
-
-#: data/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Show preferences"
-msgstr "Rādīt iestatījumus"
-
-# gdictsrc/gdict-app.c:117
-#: data/gtk/help-overlay.ui:46
-msgctxt "shortcut window"
-msgid "Scanning"
-msgstr "Skenē"
-
-#: data/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Scan folder"
-msgstr "Skenēt mapi"
-
-#: data/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Rescan current location"
-msgstr "Vēlreiz skenēt šo vietu"
-
 #: data/gtk/menus.ui:7 data/ui/baobab-treeview-menu.ui:6
 msgid "_Open Externally"
 msgstr "_Atvērt ārēji"
@@ -161,12 +118,12 @@ msgstr "_Kopēt ceļu uz starpliktuvi"
 
 #: data/gtk/menus.ui:15 data/ui/baobab-treeview-menu.ui:14
 msgid "Mo_ve to Trash"
-msgstr "Pār_vietot uz miskasti"
+msgstr "Pār_vietot uz atkritni"
 
 # gdictsrc/gdict-app.c:278
 #: data/gtk/menus.ui:21
 msgid "Go to _Parent Folder"
-msgstr "Iet uz vecāka ma_pi"
+msgstr "Iet uz vecākma_pi"
 
 #: data/gtk/menus.ui:27
 msgid "Zoom _In"
@@ -177,9 +134,8 @@ msgid "Zoom _Out"
 msgstr "Tā_lināt"
 
 #: data/ui/baobab-excluded-row.ui:7
-#| msgid "Home Folder"
 msgid "Remove Folder"
-msgstr "Izņemt mapi"
+msgstr "Noņemt mapi"
 
 #: data/ui/baobab-folder-display.ui:26 data/ui/baobab-main-window.ui:144
 msgid "Folder"
@@ -204,7 +160,7 @@ msgstr "Šī ierīce"
 
 #: data/ui/baobab-location-list.ui:19
 msgid "Remote Locations"
-msgstr "Attālās vietās"
+msgstr "Attālās vietas"
 
 #: data/ui/baobab-main-window.ui:7
 msgid "Scan Folder…"
@@ -212,7 +168,7 @@ msgstr "Skenēt mapi…"
 
 #: data/ui/baobab-main-window.ui:11
 msgid "Clear Recent List"
-msgstr "Attīrīt neseno vienumu sarakstu"
+msgstr "Notīrīt neseno vienumu sarakstu"
 
 #: data/ui/baobab-main-window.ui:17 data/ui/baobab-preferences-dialog.ui:5
 msgid "Preferences"
@@ -220,7 +176,7 @@ msgstr "Iestatījumi"
 
 #: data/ui/baobab-main-window.ui:21
 msgid "Keyboard _Shortcuts"
-msgstr "Tastatūra_s īsinājumtaustiņi"
+msgstr "Tastatūra_s saīsnes"
 
 # gcharmap/src/interface.c:208 gnome-find/gnome-find.c:89
 # gstripchart/gstripchart.c:1784 gstripchart/gstripchart.c:2071
@@ -232,7 +188,7 @@ msgstr "_Palīdzība"
 msgid "_About Disk Usage Analyzer"
 msgstr "P_ar diska izmantošanas analizatoru"
 
-#: data/ui/baobab-main-window.ui:45 src/baobab-window.vala:571
+#: data/ui/baobab-main-window.ui:45 src/baobab-window.vala:584
 msgid "Devices & Locations"
 msgstr "Ierīces un vietas"
 
@@ -253,26 +209,70 @@ msgid "Files may take more space than shown"
 msgstr "Datnes var aizņemt vairāk vietas, nekā tiek rādīts"
 
 #: data/ui/baobab-main-window.ui:259
-#| msgid "Rings Chart"
 msgid "_Rings Chart"
-msgstr "G_redzenu grafiks"
+msgstr "G_redzenu diagramma"
 
 #: data/ui/baobab-main-window.ui:273
-#| msgid "Treemap Chart"
 msgid "_Treemap Chart"
-msgstr "Koka kar_tes grafiks"
+msgstr "Koka kar_tes diagramma"
 
 #: data/ui/baobab-preferences-dialog.ui:11
 msgid "Locations to Ignore"
 msgstr "Vietas, kuras ignorēt"
+
+#: data/ui/shortcuts-dialog.ui:6
+msgctxt "shortcuts dialog"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: data/ui/shortcuts-dialog.ui:10
+msgctxt "shortcuts dialog"
+msgid "Show Help"
+msgstr "Rādīt palīdzību"
+
+#: data/ui/shortcuts-dialog.ui:16
+msgctxt "shortcuts dialog"
+msgid "Open Main Menu"
+msgstr "Atvērt galveno izvēlni"
+
+#: data/ui/shortcuts-dialog.ui:22
+msgctxt "shortcuts dialog"
+msgid "Quit"
+msgstr "Iziet"
+
+#: data/ui/shortcuts-dialog.ui:28
+msgctxt "shortcuts dialog"
+msgid "Show Keyboard Shortcuts"
+msgstr "Rādīt tastatūras saīsnes"
+
+#: data/ui/shortcuts-dialog.ui:34
+msgctxt "shortcuts dialog"
+msgid "Show Preferences"
+msgstr "Rādīt iestatījumus"
+
+# gdictsrc/gdict-app.c:117
+#: data/ui/shortcuts-dialog.ui:41
+msgctxt "shortcuts dialog"
+msgid "Scanning"
+msgstr "Skenēšana"
+
+#: data/ui/shortcuts-dialog.ui:45
+msgctxt "shortcuts dialog"
+msgid "Scan Folder"
+msgstr "Skenēt mapi"
+
+#: data/ui/shortcuts-dialog.ui:51
+msgctxt "shortcuts dialog"
+msgid "Rescan Current Location"
+msgstr "Vēlreiz skenēt šo vietu"
 
 #: src/baobab-application.vala:33
 msgid ""
 "Do not skip directories on different file systems. Ignored if DIRECTORY is "
 "not specified."
 msgstr ""
-"Neizlaist direktorijus uz dažādām datņu sistēmām. Tiek ignorēts, ja nav "
-"norādīts mainīgais DIRECTORY."
+"Neizlaist direktorijas, kas atrodas citās datņu sistēmās. Tiek ignorēts, ja "
+"nav norādīts DIRECTORY."
 
 #: src/baobab-application.vala:34
 msgid "Print version information and exit"
@@ -282,9 +282,9 @@ msgstr "Parādīt informāciju par versiju un iziet"
 #, c-format
 msgid "%d item"
 msgid_plural "%d items"
-msgstr[0] "%d vienums"
-msgstr[1] "%d vienumi"
-msgstr[2] "%d vienumu"
+msgstr[0] "%d vienumu"
+msgstr[1] "%d vienums"
+msgstr[2] "%d vienumi"
 
 #. Translators: when the last modified time is unknown
 #: src/baobab-cellrenderers.vala:30 src/baobab-location-list.vala:81
@@ -301,27 +301,27 @@ msgstr "Šodien"
 #, c-format
 msgid "%lu day"
 msgid_plural "%lu days"
-msgstr[0] "%lu dienas"
-msgstr[1] "%lu dienām"
-msgstr[2] "%lu dienām"
+msgstr[0] "%lu dienu"
+msgstr[1] "%lu diena"
+msgstr[2] "%lu dienas"
 
 #. Translators: when the last modified time is "months" months ago
 #: src/baobab-cellrenderers.vala:48
 #, c-format
 msgid "%lu month"
 msgid_plural "%lu months"
-msgstr[0] "%lu mēneša"
-msgstr[1] "%lu mēnešiem"
-msgstr[2] "%lu mēnešiem"
+msgstr[0] "%lu mēnešu"
+msgstr[1] "%lu mēnesis"
+msgstr[2] "%lu mēneši"
 
 #. Translators: when the last modified time is "years" years ago
 #: src/baobab-cellrenderers.vala:52
 #, c-format
 msgid "%lu year"
 msgid_plural "%lu years"
-msgstr[0] "%lu gada"
-msgstr[1] "%lu gadiem"
-msgstr[2] "%lu gadiem"
+msgstr[0] "%lu gadu"
+msgstr[1] "%lu gads"
+msgstr[2] "%lu gadi"
 
 #: src/baobab-location-list.vala:67
 #, c-format
@@ -342,7 +342,7 @@ msgstr "%s izmantots"
 
 #: src/baobab-location-list.vala:88
 msgid "Unmounted"
-msgstr "Nav montēts"
+msgstr "Nav piemontēts"
 
 #: src/baobab-location.vala:73
 msgid "Home Folder"
@@ -355,106 +355,56 @@ msgstr "Dators"
 #. The only activatable row is "Add location"
 #: src/baobab-preferences-dialog.vala:51
 msgid "Select Location to Ignore"
-msgstr "Izvēlieties vietas, kuras ignorēt"
+msgstr "Izvēlieties vietu, ko ignorēt"
 
 #: src/baobab-preferences-dialog.vala:91
-#| msgid "Add Location…"
 msgid "_Add Location"
 msgstr "_Pievienot vietu"
 
-#: src/baobab-window.vala:179
+#: src/baobab-window.vala:181
 msgid "Select Folder"
 msgstr "Izvēlieties mapi"
 
-#: src/baobab-window.vala:186
+#: src/baobab-window.vala:188
 msgid "Recursively analyze mount points"
-msgstr "Rekursīvi analizēt montēšanas punktus"
+msgstr "Rekursīvi analizēt piemontēšanas punktus"
 
-#: src/baobab-window.vala:210
+#: src/baobab-window.vala:212
 msgid "Could not analyze volume"
 msgstr "Nevarēja izanalizēt sējumu"
 
-#: src/baobab-window.vala:269
+#: src/baobab-window.vala:271
 msgid "translator-credits"
 msgstr ""
 "Raivis Dejus <orvils@gmail.com>\n"
-"Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>"
+"Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
+"Rihards Priedītis <rprieditis@gmail.com>"
 
-#: src/baobab-window.vala:329
+#: src/baobab-window.vala:331
 msgid "Failed to open file"
 msgstr "Neizdevās atvērt datni"
 
-#: src/baobab-window.vala:346
+#: src/baobab-window.vala:348
 msgid "Failed to trash file"
-msgstr "Neizdevās izmest datni"
+msgstr "Neizdevās pārvietot datni uz atkritni"
 
 # logview/logrtns.c:202
-#: src/baobab-window.vala:623
+#: src/baobab-window.vala:636
 msgid "Could not scan folder"
 msgstr "Nevarēja skenēt mapi"
 
-#: src/baobab-window.vala:638
+#: src/baobab-window.vala:651
 msgid "Scan completed"
 msgstr "Skenēšana pabeigta"
 
 # logview/logrtns.c:202
-#: src/baobab-window.vala:639
+#: src/baobab-window.vala:652
 #, c-format
 msgid "Completed scan of “%s”"
-msgstr "“%s” skenēšana pabeigta"
+msgstr "„%s” skenēšana pabeigta"
 
 # logview/logrtns.c:211 logview/logrtns.c:221
-#: src/baobab-window.vala:679
+#: src/baobab-window.vala:692
 #, c-format
 msgid "“%s” is not a valid folder"
-msgstr "“%s” nav derīga mape"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Go back to location list"
-#~ msgstr "Iet atpakaļ uz vietu sarakstu"
-
-#~ msgid "Back"
-#~ msgstr "Atpakaļ"
-
-#~ msgid "Close"
-#~ msgstr "Aizvērt"
-
-#~ msgid "Failed to move file to the trash"
-#~ msgstr "Neizdevās pārvietot datni uz miskasti"
-
-#~ msgid "Could not always detect occupied disk sizes."
-#~ msgstr "Neizdevās vienmēr noteikt aizņemto disku izmērus."
-
-#~ msgid "Apparent sizes may be shown instead."
-#~ msgstr "Tā vietā var tikt rādīti saskatāmie izmēri."
-
-#~ msgid "Could not analyze disk usage."
-#~ msgstr "Nevarēja izanalizēt diska izmantojumu."
-
-#~ msgid "_Open Folder"
-#~ msgstr "_Atvērt mapi"
-
-#~ msgid "This Computer"
-#~ msgstr "Šajā datorā"
-
-#~ msgid "Go back to location list"
-#~ msgstr "Iet atpakaļ uz vietu sarakstu"
-
-#~ msgid "A graphical tool to analyze disk usage."
-#~ msgstr "Grafisks rīks diska izmantojuma analizēšanai."
-
-#~ msgid "Window state"
-#~ msgstr "Loga stāvoklis"
-
-#~ msgid "The GdkWindowState of the window"
-#~ msgstr "Loga GdkWindowState"
-
-#~ msgid "_Cancel"
-#~ msgstr "At_celt"
-
-#~ msgid "_Open"
-#~ msgstr "_Atvērt"
-
-#~ msgid "Failed to show help"
-#~ msgstr "Neizdevās parādīt palīdzību"
-
+msgstr "„%s” nav derīga mape"
